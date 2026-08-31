@@ -1,0 +1,6 @@
+Pillow
+PyMySQL
+customtkinter
+tkcalendar
+fpdf2
+segno

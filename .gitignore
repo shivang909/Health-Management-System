@@ -1,0 +1,28 @@
+# Secrets / local configuration
+.env
+.env.*
+!.env.example
+
+# Python generated files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE settings
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated patient documents / QR outputs
+Patient_QR/*.png
+Patient_QR/*.pdf
+Patient_QR/*.jpg
+Patient_QR/*.jpeg
+Patient_QR/*.webp
+
+# Runtime-generated HTML reports
+bill.html
+patient_card.html
